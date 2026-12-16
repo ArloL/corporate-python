@@ -72,7 +72,7 @@ jobs:
           --entrypoint "${PWD}/nss-entrypoint.sh" \
           --volume "${PWD}:${PWD}" \
           --workdir "${PWD}" \
-          ${{ env.DOCKER_REPOSITORY }}:${{ env.PYTHON_BASE_VERSION }}
+          "${DOCKER_REPOSITORY}:${PYTHON_BASE_VERSION}"
     - name: Ensure clean build
       run: |
         git diff --exit-code
