@@ -82,7 +82,7 @@ jobs:
           --entrypoint "${PWD}/nss-entrypoint.sh" \
           --volume "${PWD}:${PWD}" \
           --workdir "${PWD}" \
-          ${{ env.DOCKER_REPOSITORY }}:${{ env.PYTHON_BASE_VERSION }}
+          "${DOCKER_REPOSITORY}:${PYTHON_BASE_VERSION}"
     - name: Push container
       uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
       with:
